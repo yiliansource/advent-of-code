@@ -4,3 +4,5 @@ node_modules/
 
 # make sure inputs are not commited
 input.txt
+
+.yarn/install-state.gz
